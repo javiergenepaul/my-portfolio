@@ -3,11 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useIsMobile } from "../hooks";
 import { GameHighScorePanel } from "../components/game-high-score-panel";
-import {
-  isBetterScore,
-  useGameHighScoresStore,
-  type GameScoreKey,
-} from "@/stores";
+import { isBetterScore, useGameBest, type GameScoreKey } from "@/stores";
 import { translate, useLocaleRefresh } from "@/i18n";
 
 // ── Constants ──────────────────────────────────────────────────────────────────
@@ -157,12 +153,8 @@ export function JumpContent() {
   const [score, setScore] = useState(0);
   const [runToken, setRunToken] = useState(0);
   const keys = useRef({ left: false, right: false, jumpPressed: false });
-  const easyBest = useGameHighScoresStore(
-    (state) => state.scores["jump-easy"]?.[0]?.value ?? 0,
-  );
-  const hardBest = useGameHighScoresStore(
-    (state) => state.scores["jump-hard"]?.[0]?.value ?? 0,
-  );
+  const easyBest = useGameBest("jump-easy") ?? 0;
+  const hardBest = useGameBest("jump-hard") ?? 0;
 
   const gs = useRef<GS>({
     vw: BASE_W,

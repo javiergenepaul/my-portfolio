@@ -570,7 +570,7 @@ export function LiveWallpaper() {
           // Downscaled from the original 8K / 9.4 MB source to 2560px / ~310 KB.
           // This background is the 2026 LCP element, so its weight directly
           // drives the score.
-          backgroundImage: "url('/wallpapers/kawasaki-ninja-500.jpg')",
+          backgroundImage: "url('/wallpapers/byd-sealion-6.jpg')",
           backgroundSize: "cover",
           backgroundPosition: "center 72%",
           backgroundRepeat: "no-repeat",

@@ -13,6 +13,7 @@ import {
   KRYTERION_COMPANY_URL,
   MACH95_COMPANY_URL,
   MAGIC_COMPANY_URL,
+  MYPASS_COMPANY_URL,
 } from "@/config/constants";
 
 /**
@@ -20,6 +21,17 @@ import {
  * Factory function so translate() runs at render time.
  */
 export const getExperience = (): ContentBodyInterface[] => [
+  {
+    title: translate("about.experience.experience.mypass.title"),
+    subtitle: translate("about.experience.experience.mypass.subtitle"),
+    description: translate("about.experience.experience.mypass.description"),
+    startYear: dayjs("2026-08-01"),
+    endYear: "present",
+    watermarkAlt: translate("about.experience.experience.mypass.alt"),
+    subtitleUrl: MYPASS_COMPANY_URL,
+    isWork: true,
+    employmentType: "Contractual",
+  },
   {
     title: translate("about.experience.experience.kryterion.title"),
     description: translate("about.experience.experience.kryterion.description"),

@@ -41,12 +41,12 @@ export function toBullets(description: string): string[] {
 }
 
 export function employmentLabel(
-  type?: "Full-time" | "Part-time",
+  type?: "Full-time" | "Part-time" | "Contractual",
 ): string | undefined {
   if (!type) return undefined;
-  return type === "Full-time"
-    ? translate("win26.employment.fullTime")
-    : translate("win26.employment.partTime");
+  if (type === "Full-time") return translate("win26.employment.fullTime");
+  if (type === "Contractual") return translate("win26.employment.contractual");
+  return translate("win26.employment.partTime");
 }
 
 /**

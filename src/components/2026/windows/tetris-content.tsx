@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useIsMobile } from "../hooks";
 import { GameHighScorePanel } from "../components/game-high-score-panel";
-import { isBetterScore, useGameHighScoresStore } from "@/stores";
+import { isBetterScore, useGameBest } from "@/stores";
 import { translate, useLocaleRefresh } from "@/i18n";
 
 // ── Board constants ────────────────────────────────────────────────────────────
@@ -168,9 +168,7 @@ export function TetrisContent() {
     "idle",
   );
   const [runToken, setRunToken] = useState(0);
-  const tetrisBest = useGameHighScoresStore(
-    (state) => state.scores.tetris?.[0]?.value ?? null,
-  );
+  const tetrisBest = useGameBest("tetris");
   const isNewRecord =
     phase === "dead" && isBetterScore("tetris", score, tetrisBest);
 

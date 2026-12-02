@@ -777,6 +777,12 @@
         }
       },
       "experience": {
+        "mypass": {
+          "title": "Senior Software Engineer",
+          "subtitle": "MyPass Global",
+          "description": "Working as a Senior Software Engineer on MyPass Global's workforce compliance platform. Building and maintaining full-stack features, reviewing code, and helping shape technical direction in a remote, distributed team.",
+          "alt": "MyPass Global Logo"
+        },
         "magic": {
           "title": "Full Stack Software Developer",
           "subtitle": "Magic",
@@ -1093,6 +1099,7 @@
     "englishOnly": "This window is only available in English.",
     "employment": {
       "fullTime": "Full-time",
+      "contractual": "Contractual",
       "partTime": "Part-time"
     },
     "resume": {
@@ -1158,7 +1165,7 @@
       "savedForRun": "Saved for this run.",
       "finishRunToSave": "Finish the run to save a score.",
       "saveNewRecord": "New high score. Save it to lock it in.",
-      "saveRunDefault": "Save this run to the persistent leaderboard.",
+      "saveRunDefault": "Save this run to the global leaderboard.",
       "noSavedScoresYet": "No saved scores yet",
       "playAgain": "Play Again",
       "restart": "Restart",
@@ -1172,7 +1179,16 @@
       "next": "Next",
       "score": "Score",
       "level": "Level",
-      "lines": "Lines"
+      "lines": "Lines",
+      "hallOfFame": "Hall of Fame",
+      "saving": "Saving…",
+      "saveFailed": "Couldn't save your score. Try again.",
+      "tooManySaves": "Too many saves just now. Give it a minute.",
+      "alreadyOnBoard": "That run is already on the board.",
+      "scoreRejected": "That score couldn't be verified.",
+      "loadingScores": "Loading the leaderboard…",
+      "couldntLoadScores": "Couldn't load the leaderboard",
+      "retry": "Retry"
     },
     "snakeUi": {
       "startMobile": "Tap or swipe to start",

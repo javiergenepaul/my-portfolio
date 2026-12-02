@@ -777,6 +777,12 @@
         }
       },
       "experience": {
+        "mypass": {
+          "title": "Senior Software Engineer",
+          "subtitle": "MyPass Global",
+          "description": "Nagtatrabaho bilang Senior Software Engineer sa workforce compliance platform ng MyPass Global. Nagtatayo at nagpapanatili ng mga full-stack na feature, nagrerepaso ng code, at tumutulong sa paghubog ng teknikal na direksyon sa isang remote, distributed na team.",
+          "alt": "MyPass Global Logo"
+        },
         "magic": {
           "title": "Full Stack Software Developer",
           "subtitle": "Magic",
@@ -1093,6 +1099,7 @@
     "englishOnly": "Available lang ang window na ito sa Ingles.",
     "employment": {
       "fullTime": "Full-time",
+      "contractual": "Contractual",
       "partTime": "Part-time"
     },
     "resume": {
@@ -1158,7 +1165,7 @@
       "savedForRun": "Na-save na para sa run na ito.",
       "finishRunToSave": "Tapusin muna ang run bago mag-save ng score.",
       "saveNewRecord": "Bagong high score. I-save ito para manatili.",
-      "saveRunDefault": "I-save ang run na ito sa persistent leaderboard.",
+      "saveRunDefault": "I-save ang run na ito sa global na leaderboard.",
       "noSavedScoresYet": "Wala pang naka-save na score",
       "playAgain": "Maglaro Muli",
       "restart": "Ulitin",
@@ -1172,7 +1179,16 @@
       "next": "Susunod",
       "score": "Score",
       "level": "Level",
-      "lines": "Mga Linya"
+      "lines": "Mga Linya",
+      "hallOfFame": "Hall of Fame",
+      "saving": "Sine-save…",
+      "saveFailed": "Hindi na-save ang iyong score. Subukan ulit.",
+      "tooManySaves": "Masyadong madalas ang pag-save. Sandali lang.",
+      "alreadyOnBoard": "Nasa board na ang run na iyan.",
+      "scoreRejected": "Hindi ma-verify ang score na iyan.",
+      "loadingScores": "Niloload ang leaderboard…",
+      "couldntLoadScores": "Hindi ma-load ang leaderboard",
+      "retry": "Subukan ulit"
     },
     "snakeUi": {
       "startMobile": "Tap o swipe para magsimula",

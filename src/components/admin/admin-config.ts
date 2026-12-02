@@ -200,7 +200,7 @@ export const CONTENT_TYPES: ContentTypeDef[] = [
         name: "employmentType",
         label: "Employment type",
         type: "select",
-        options: ["Full-time", "Part-time"],
+        options: ["Full-time", "Part-time", "Contractual"],
       },
       { name: "startDate", label: "Start date", type: "date" },
       { name: "endDate", label: "End date", type: "date-present" },

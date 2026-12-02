@@ -761,6 +761,12 @@
         }
       },
       "experience": {
+        "mypass": {
+          "title": "シニア ソフトウェア エンジニア",
+          "subtitle": "MyPass Global",
+          "description": "MyPass Globalの労働力コンプライアンス プラットフォームでシニア ソフトウェア エンジニアとして従事しています。フルスタック機能の構築と保守、コードレビュー、そしてリモートの分散チームにおける技術的方針づくりに携わっています。",
+          "alt": "MyPass Global ロゴ"
+        },
         "magic": {
           "title": "フルスタック ソフトウェア デベロッパー",
           "subtitle": "Magic",
@@ -1094,6 +1100,7 @@
     "englishOnly": "このウィンドウは英語のみ対応しています。",
     "employment": {
       "fullTime": "フルタイム",
+      "contractual": "契約社員",
       "partTime": "パートタイム"
     },
     "resume": {
@@ -1159,7 +1166,7 @@
       "savedForRun": "このプレイは保存済みです。",
       "finishRunToSave": "スコアを保存するにはプレイを完了してください。",
       "saveNewRecord": "新記録です。保存して残しましょう。",
-      "saveRunDefault": "このプレイを永続リーダーボードに保存します。",
+      "saveRunDefault": "このランを世界ランキングに保存します。",
       "noSavedScoresYet": "保存されたスコアはまだありません",
       "playAgain": "もう一度遊ぶ",
       "restart": "やり直す",
@@ -1173,7 +1180,16 @@
       "next": "次",
       "score": "スコア",
       "level": "レベル",
-      "lines": "ライン"
+      "lines": "ライン",
+      "hallOfFame": "殿堂",
+      "saving": "保存中…",
+      "saveFailed": "スコアを保存できませんでした。もう一度お試しください。",
+      "tooManySaves": "保存が多すぎます。少し時間を置いてください。",
+      "alreadyOnBoard": "このランはすでに登録されています。",
+      "scoreRejected": "このスコアは確認できませんでした。",
+      "loadingScores": "ランキングを読み込み中…",
+      "couldntLoadScores": "ランキングを読み込めませんでした",
+      "retry": "再試行"
     },
     "snakeUi": {
       "startMobile": "タップまたはスワイプで開始",

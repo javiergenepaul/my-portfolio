@@ -98,6 +98,18 @@ export const RESUME_SUMMARY =
 
 export const RESUME_EXPERIENCE: ResumeExperience[] = [
   {
+    role: "Senior Software Engineer",
+    company: "MyPass Global",
+    employmentType: "Contractual · Remote",
+    location: "Remote",
+    period: "Aug 2026 – Present",
+    bullets: [
+      "Build and maintain full-stack features for a workforce compliance platform used by employers and contractors.",
+      "Review code and set frontend conventions, raising consistency and maintainability across the codebase.",
+      "Work asynchronously with a distributed team, owning features from requirements through release.",
+    ],
+  },
+  {
     role: "Software Engineer",
     company: "Kryterion by Drake International",
     employmentType: "Full-time",

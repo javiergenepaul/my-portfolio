@@ -7,6 +7,7 @@ import {
   ExternalLink,
   Loader2,
   Send,
+  Trophy,
   FileText,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -95,6 +96,12 @@ function AdminShell({ children }: { children: React.ReactNode }) {
             icon={<Send size={16} />}
             label="Testimonial requests"
           />
+          <NavItem
+            href="/admin/hall-of-fame"
+            active={pathname.startsWith("/admin/hall-of-fame")}
+            icon={<Trophy size={16} />}
+            label="Hall of Fame"
+          />
         </nav>
 
         <div className="p-3 border-t border-border">
@@ -163,6 +170,17 @@ function AdminShell({ children }: { children: React.ReactNode }) {
               )}
             >
               Requests
+            </GuardedLink>
+            <GuardedLink
+              href="/admin/hall-of-fame"
+              className={cn(
+                "shrink-0 text-xs px-2.5 py-1.5 rounded-md whitespace-nowrap",
+                pathname.startsWith("/admin/hall-of-fame")
+                  ? "bg-primary/10 text-primary"
+                  : "text-muted-foreground",
+              )}
+            >
+              Hall of Fame
             </GuardedLink>
           </div>
 

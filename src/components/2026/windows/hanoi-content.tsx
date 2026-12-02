@@ -4,11 +4,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import { motion } from "framer-motion";
 import { useIsMobile } from "../hooks";
 import { GameHighScorePanel } from "../components/game-high-score-panel";
-import {
-  isBetterScore,
-  type GameScoreKey,
-  useGameHighScoresStore,
-} from "@/stores";
+import { isBetterScore, type GameScoreKey, useGameBest } from "@/stores";
 import { translate, useLocaleRefresh } from "@/i18n";
 
 // ── Constants ──────────────────────────────────────────────────────────────────
@@ -282,9 +278,7 @@ export function HanoiContent() {
   const scoreKey = (
     numDiscs >= 3 && numDiscs <= 6 ? `hanoi-${numDiscs}` : "hanoi-3"
   ) as GameScoreKey;
-  const hanoiBest = useGameHighScoresStore(
-    (state) => state.scores[scoreKey]?.[0]?.value ?? null,
-  );
+  const hanoiBest = useGameBest(scoreKey);
   const isNewRecord =
     phase === "won" && isBetterScore(scoreKey, moves, hanoiBest);
 

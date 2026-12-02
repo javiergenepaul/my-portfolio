@@ -140,7 +140,9 @@ export const ContentBody = (props: ContentBodyInterface) => {
                 className={
                   employmentType === "Part-time"
                     ? "rounded-full bg-amber-500/10 px-2 py-0.5 text-[10px] font-semibold text-amber-500"
-                    : "rounded-full bg-blue-500/10 px-2 py-0.5 text-[10px] font-semibold text-blue-500"
+                    : employmentType === "Contractual"
+                      ? "rounded-full bg-violet-500/10 px-2 py-0.5 text-[10px] font-semibold text-violet-500"
+                      : "rounded-full bg-blue-500/10 px-2 py-0.5 text-[10px] font-semibold text-blue-500"
                 }
               >
                 {employmentType}

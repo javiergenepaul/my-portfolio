@@ -777,6 +777,12 @@
         }
       },
       "experience": {
+        "mypass": {
+          "title": "Senior Software Engineer",
+          "subtitle": "MyPass Global",
+          "description": "Nagtrabaho isip Senior Software Engineer sa workforce compliance platform sa MyPass Global. Nagtukod ug nagmintinar sa mga full-stack nga feature, nagrepaso og code, ug nagtabang sa paghulma sa teknikal nga direksyon sa usa ka remote, distributed nga team.",
+          "alt": "MyPass Global Logo"
+        },
         "magic": {
           "title": "Full Stack Software Developer",
           "subtitle": "Magic",
@@ -1093,6 +1099,7 @@
     "englishOnly": "Kining bintanaa anaa lang sa Iningles.",
     "employment": {
       "fullTime": "Full-time",
+      "contractual": "Contractual",
       "partTime": "Part-time"
     },
     "resume": {
@@ -1158,7 +1165,7 @@
       "savedForRun": "Na-save na para niining run.",
       "finishRunToSave": "Humana ang run aron maka-save og score.",
       "saveNewRecord": "Bag-ong high score. I-save kini aron mapabilin.",
-      "saveRunDefault": "I-save kini nga run sa persistent leaderboard.",
+      "saveRunDefault": "I-save kini nga run sa global nga leaderboard.",
       "noSavedScoresYet": "Wala pay naka-save nga score",
       "playAgain": "Duwa Pag-usab",
       "restart": "Sugdi Pag-usab",
@@ -1172,7 +1179,16 @@
       "next": "Sunod",
       "score": "Score",
       "level": "Level",
-      "lines": "Mga Linya"
+      "lines": "Mga Linya",
+      "hallOfFame": "Hall of Fame",
+      "saving": "Gi-save…",
+      "saveFailed": "Wala ma-save ang imong score. Sulayi pag-usab.",
+      "tooManySaves": "Sobra ka daghan nga pag-save. Hulat usa kadiyot.",
+      "alreadyOnBoard": "Naa na sa board kana nga run.",
+      "scoreRejected": "Dili ma-verify kana nga score.",
+      "loadingScores": "Gi-load ang leaderboard…",
+      "couldntLoadScores": "Wala ma-load ang leaderboard",
+      "retry": "Sulayi pag-usab"
     },
     "snakeUi": {
       "startMobile": "Tap o swipe aron magsugod",

@@ -291,7 +291,9 @@ export function AboutContent() {
                             >
                               {exp.employmentType === "Full-time"
                                 ? translate("win26.employment.fullTime")
-                                : translate("win26.employment.partTime")}
+                                : exp.employmentType === "Contractual"
+                                  ? translate("win26.employment.contractual")
+                                  : translate("win26.employment.partTime")}
                             </span>
                           )}
                         </div>

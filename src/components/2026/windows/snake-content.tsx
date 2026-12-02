@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useIsMobile } from "../hooks";
 import { GameHighScorePanel } from "../components/game-high-score-panel";
-import { isBetterScore, useGameHighScoresStore } from "@/stores";
+import { isBetterScore, useGameBest } from "@/stores";
 import { translate, useLocaleRefresh } from "@/i18n";
 
 const GRID = 20;
@@ -75,9 +75,7 @@ export function SnakeContent() {
   const [score, setScore] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
   const [runToken, setRunToken] = useState(0);
-  const snakeBest = useGameHighScoresStore(
-    (state) => state.scores.snake?.[0]?.value ?? null,
-  );
+  const snakeBest = useGameBest("snake");
   const isNewRecord =
     phase === "dead" && isBetterScore("snake", score, snakeBest);
 

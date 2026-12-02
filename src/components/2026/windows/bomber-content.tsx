@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useIsMobile } from "../hooks";
 import { GameHighScorePanel } from "../components/game-high-score-panel";
-import { isBetterScore, useGameHighScoresStore } from "@/stores";
+import { isBetterScore, useGameBest } from "@/stores";
 import { translate, useLocaleRefresh } from "@/i18n";
 
 const COLS = 13;
@@ -182,9 +182,7 @@ export function BomberContent() {
   const [containerWidth, setContainerWidth] = useState(0);
   const [runToken, setRunToken] = useState(0);
   const [game, setGame] = useState<GameState>(() => createGame());
-  const bomberBest = useGameHighScoresStore(
-    (state) => state.scores.bomber?.[0]?.value ?? null,
-  );
+  const bomberBest = useGameBest("bomber");
   const isNewRecord =
     (game.phase === "won" || game.phase === "dead") &&
     isBetterScore("bomber", game.score, bomberBest);
